@@ -1,6 +1,5 @@
 # Install using an Android phone
-#### This method should only be used if you don't have a PC as it is more difficult to do!
-Before continuing, you need to enable developer mode on your headset! There is a tutorial on how to do it [[here!|Enabling-Developer-Mode]]
+### Before continuing, you need to enable developer mode on your headset! There is a tutorial on how to do it [[here!|Enabling-Developer-Mode]]
 
 ## Installing a file explorer in your quest
 - If you already have a file explorer in your quest, go to [Downloading Breachers](#installing-breachers-open-alpha)
