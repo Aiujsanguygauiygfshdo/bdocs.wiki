@@ -1,1 +1,1 @@
-Made with ❤️ and <> by [AngelCMHxD](https://github.com/AngelCMHxD)!
+Made with ❤️ by [AngelCMHxD](https://github.com/AngelCMHxD)!
